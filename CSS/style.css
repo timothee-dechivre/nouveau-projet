@@ -1,0 +1,35 @@
+
+@import url("component/container.css");
+@import url("component/avatar.css");
+@import url("component/button.css");
+@import url("component/banner.css");
+@import url("component/card.css");
+
+
+body {
+  font-family: "Cantata One", serif;
+    font-size: 18px;
+    margin: 0px auto;
+
+}
+
+ h1, h2{
+  font-family: "Cantata One", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 18px;
+}
+
+h2 {
+  color: whitesmoke;
+  padding-bottom: 100px;
+}
+
+a {
+  text-decoration: none;
+
+}
+
+
+
+  
